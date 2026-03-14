@@ -1,4 +1,4 @@
-Software engineer
+Software Developer
 -----------------
 
 *   🌍  I'm based in Tanzania
